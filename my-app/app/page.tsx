@@ -165,7 +165,7 @@ export default function Home() {
                     Average:{" "}
                     <span className="ml-1 font-bold text-black">$10,000</span>
                   </p>
-                  <div className="bg-gray-300 mr-1 p-3 pt-8 rounded-lg h-6"></div>
+                  <div className="bg-gray-300  p-3 pt-8 rounded-lg h-6"></div>
                   <div className="bg-black mr-1 p-3 pt-12 rounded-lg h-6"></div>
                   <div className="bg-gray-300 mr-1 p-3 pt-15 rounded-lg h-6"></div>
                   <div className="bg-gray-300 mr-1 p-3 pt-4 rounded-lg h-6"></div>
