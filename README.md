@@ -38,5 +38,5 @@ It’s ideal for learning responsive design, UI component structure, and Tailwin
 
 ---
 
-## 📂 Folder Structure
+
 
