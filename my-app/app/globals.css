@@ -1,26 +1,118 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@keyframes fadeInOut {
+
+    0%,
+    100% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+#fade-box {
+    animation: fadeInOut 2s ease-in-out infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+#logo {
+    width: 10%;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+header {
+    z-index: 2;
+    position: fixed;
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    width: fit-content;
+}
+
+.btn-black,
+.btn-white,
+.btn-gray,
+.btn-black-rounded {
+    display: flex;
+    align-items: center;
+    height: fit-content;
+    margin-right: 0.25rem;
+    margin-top: 0.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    font-size: 0.875rem;
+    border-radius: 0.75rem;
+    transition: all 0.1s ease-in-out;
+}
+
+.btn-black {
+    background-color: #000;
+    color: #fff;
+}
+
+.btn-black:hover {
+    background-color: #1e293b;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.btn-white {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+}
+
+.btn-white:hover {
+    background-color: #f1f5f9;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-black-rounded {
+    background-color: #000;
+    color: #fff;
+    border-radius: 9999px;
+}
+
+.btn-black-rounded:hover {
+    background-color: #1e293b;
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-gray {
+    color: #9ca3af;
+    border: 2px solid #d1d5db;
+    border-radius: 9999px;
+}
+
+.btn-gray:hover {
+    color: #000;
+    border-color: #000;
+    transform: scale(1.05);
+}
+
+#main_cont {
+    height: 80%;
+    margin-left: 10%;
+}
+
+#centre,
+#main_cont {
+    width: 60%;
+}
+
+#access div {
+    width: 48%;
+}
+
+#info div {
+    width: 32%;
+}
+
+#right {
+    margin-left: 10%;
+    width: 20%;
 }
